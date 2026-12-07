@@ -38,7 +38,6 @@ public class Ornek_6_22 {
 		int kombinasyon = f1 / (f2 * f3);
 		System.out.println("C(" + n + ", " + r + ") = " + kombinasyon);
 
-		input.close();
 	}
 }
 /* örnek çıktı
