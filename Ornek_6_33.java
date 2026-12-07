@@ -19,8 +19,6 @@ public class Ornek_6_33 {
 		} else {
 			System.out.println(yil + " yılı artık yıl değildir.");
 		}
-
-		input.close();
 	}
 }
 /* örnek çıktı
