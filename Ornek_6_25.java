@@ -34,8 +34,6 @@ public class Ornek_6_25 {
 		} else {
 			System.out.println("Gerçek kök yoktur (sanal kökler vardır).");
 		}
-
-		input.close();
 	}
 }
 /* örnek çıktı
