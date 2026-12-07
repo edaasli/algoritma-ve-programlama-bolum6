@@ -24,8 +24,6 @@ public class Ornek_6_20 {
 			
 		}
 		System.out.println();
-
-     input.close();
 	}
 
 }
