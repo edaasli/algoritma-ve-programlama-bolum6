@@ -18,7 +18,7 @@ public class Alistirma_1 {
 		}
 	}
 }
-/*
+/* örnek
 Bir sayi giriniz: -45
 Girilen sayi negatiftir.
 */
